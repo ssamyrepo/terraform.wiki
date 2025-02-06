@@ -1,5 +1,3 @@
-This transcript is from a comprehensive tutorial series titled "Terraform in 1 video | Learn every concept with Demo | Notes in GitHub" by Abhishek Veeramalla. The series is designed to take learners from zero to hero in Terraform, covering all essential concepts with practical demonstrations. Below is a summary of the key topics covered in the series:
-
 ### **Day 1: Introduction to Terraform**
 - **What is Infrastructure as Code (IaC)?**: Explanation of IaC and how Terraform fits into this concept.
 - **Why Terraform?**: Terraform is a universal tool that works across multiple cloud providers (AWS, Azure, GCP, etc.), making it a must-have skill for DevOps and Cloud engineers.
